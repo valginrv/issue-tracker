@@ -1,0 +1,17 @@
+cd backend
+
+@"
+[phases.setup]
+nixPkgs = ['nodejs-18_x']
+
+[phases.install]
+cmds = ['npm install']
+
+[phases.build]
+cmds = ['npm run build']
+
+[start]
+cmd = 'npm start'
+"@ | Out-File -FilePath nixpacks.toml -Encoding utf8
+
+cd ..
